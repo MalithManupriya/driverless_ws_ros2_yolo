@@ -1,0 +1,6 @@
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/driverless_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/driverless_sim
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/driverless_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/driverless_sim
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/driverless_sim -- -j8 -l8
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/driverless_sim -- -j8 -l8
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/driverless_sim
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/driverless_sim' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/driverless_sim

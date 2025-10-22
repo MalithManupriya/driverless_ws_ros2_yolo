@@ -1,0 +1,6 @@
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/midline_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/midline_estimator
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/midline_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/midline_estimator
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/midline_estimator -- -j8 -l8
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/midline_estimator -- -j8 -l8
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/midline_estimator
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/midline_estimator

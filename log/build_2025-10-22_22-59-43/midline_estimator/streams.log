@@ -1,0 +1,70 @@
+[0.025s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/midline_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/midline_estimator
+[0.327s] -- The C compiler identification is GNU 13.3.0
+[0.887s] -- The CXX compiler identification is GNU 13.3.0
+[1.426s] -- Detecting C compiler ABI info
+[1.635s] -- Detecting C compiler ABI info - done
+[1.648s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.649s] -- Detecting C compile features
+[1.649s] -- Detecting C compile features - done
+[1.723s] -- Detecting CXX compiler ABI info
+[1.964s] -- Detecting CXX compiler ABI info - done
+[1.972s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.972s] -- Detecting CXX compile features
+[1.972s] -- Detecting CXX compile features - done
+[2.003s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.167s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.573s] -- Configuring done (2.5s)
+[2.578s] -- Generating done (0.0s)
+[2.579s] [33mCMake Warning:
+[2.579s]   Manually-specified variables were not used by the project:
+[2.580s] 
+[2.580s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[2.580s]     CATKIN_SYMLINK_INSTALL
+[2.580s] 
+[2.580s] [0m
+[2.582s] -- Build files have been written to: /home/malith/driverless_ws_ros2_yolo/build/midline_estimator
+[2.594s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/midline_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/midline_estimator
+[2.595s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/midline_estimator -- -j8 -l8
+[2.653s] Built target ament_cmake_python_copy_midline_estimator
+[2.911s] running egg_info
+[2.912s] creating midline_estimator.egg-info
+[2.934s] writing midline_estimator.egg-info/PKG-INFO
+[2.934s] writing dependency_links to midline_estimator.egg-info/dependency_links.txt
+[2.935s] writing top-level names to midline_estimator.egg-info/top_level.txt
+[2.935s] writing manifest file 'midline_estimator.egg-info/SOURCES.txt'
+[3.010s] reading manifest file 'midline_estimator.egg-info/SOURCES.txt'
+[3.011s] writing manifest file 'midline_estimator.egg-info/SOURCES.txt'
+[3.050s] Built target ament_cmake_python_build_midline_estimator_egg
+[3.068s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/midline_estimator -- -j8 -l8
+[3.070s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/midline_estimator
+[3.077s] -- Install configuration: ""
+[3.078s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/pythonpath.sh
+[3.078s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/pythonpath.dsv
+[3.078s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info
+[3.078s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/dependency_links.txt
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/top_level.txt
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/PKG-INFO
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/SOURCES.txt
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/midline_node.py
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py
+[3.079s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py:Zone.Identifier
+[3.124s] Listing '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator'...
+[3.124s] Compiling '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py'...
+[3.124s] Compiling '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/midline_node.py'...
+[3.133s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/package_run_dependencies/midline_estimator
+[3.134s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/parent_prefix_path/midline_estimator
+[3.134s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/ament_prefix_path.sh
+[3.135s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/ament_prefix_path.dsv
+[3.135s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/path.sh
+[3.135s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/path.dsv
+[3.135s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.bash
+[3.136s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.sh
+[3.136s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.zsh
+[3.136s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.dsv
+[3.136s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/package.dsv
+[3.136s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/packages/midline_estimator
+[3.137s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/cmake/midline_estimatorConfig.cmake
+[3.137s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/cmake/midline_estimatorConfig-version.cmake
+[3.137s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/package.xml
+[3.139s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/midline_estimator' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/midline_estimator

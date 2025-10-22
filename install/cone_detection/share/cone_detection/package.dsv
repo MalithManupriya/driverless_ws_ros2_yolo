@@ -1,0 +1,12 @@
+source;share/cone_detection/hook/cmake_prefix_path.dsv
+source;share/cone_detection/hook/cmake_prefix_path.sh
+source;share/cone_detection/hook/pythonpath.dsv
+source;share/cone_detection/hook/pythonpath.sh
+source;share/cone_detection/hook/ros_package_path.dsv
+source;share/cone_detection/hook/ros_package_path.sh
+source;share/cone_detection/hook/catkin_pythonpath.dsv
+source;share/cone_detection/hook/catkin_pythonpath.sh
+source;share/cone_detection/hook/pkg_config_path.dsv
+source;share/cone_detection/hook/pkg_config_path.sh
+source;share/cone_detection/hook/pkg_config_path_multiarch.dsv
+source;share/cone_detection/hook/pkg_config_path_multiarch.sh

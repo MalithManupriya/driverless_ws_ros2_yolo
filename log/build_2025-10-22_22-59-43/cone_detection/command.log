@@ -1,0 +1,6 @@
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/cone_detection -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/cone_detection
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/cone_detection -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/cone_detection
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/cone_detection -- -j8 -l8
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/cone_detection -- -j8 -l8
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/cone_detection
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/cone_detection' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/cone_detection

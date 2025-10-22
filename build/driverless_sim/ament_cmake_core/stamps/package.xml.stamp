@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>driverless_sim</name>
+  <version>0.0.1</version>
+  <description>Gazebo Harmonic world and ROS 2 launch files for driverless simulation</description>
+  <maintainer email="you@example.com">Falcone Racing</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+</package>

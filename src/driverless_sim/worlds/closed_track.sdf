@@ -1,0 +1,16 @@
+<sdf version="1.9">
+  <world name="driverless_world">
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+
+    <!-- Example cones -->
+    <model name="blue_cone_1">
+      <pose>2 0 0 0 0 0</pose>
+      <include><uri>model://blue_cone</uri></include>
+    </model>
+    <model name="yellow_cone_1">
+      <pose>2 1 0 0 0 0</pose>
+      <include><uri>model://yellow_cone</uri></include>
+    </model>
+  </world>
+</sdf>

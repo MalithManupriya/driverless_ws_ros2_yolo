@@ -1,0 +1,3 @@
+source;share/midline_estimator/environment/ament_prefix_path.sh
+source;share/midline_estimator/environment/path.sh
+source;share/midline_estimator/environment/pythonpath.sh

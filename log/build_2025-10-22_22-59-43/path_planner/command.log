@@ -1,0 +1,6 @@
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/path_planner -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/path_planner
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/path_planner -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/path_planner
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/path_planner -- -j8 -l8
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/path_planner -- -j8 -l8
+Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/path_planner
+Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/path_planner' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/path_planner

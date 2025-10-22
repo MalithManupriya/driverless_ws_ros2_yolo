@@ -1,0 +1,64 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (2.5s)
+-- Generating done (0.0s)
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CATKIN_INSTALL_INTO_PREFIX_ROOT
+    CATKIN_SYMLINK_INSTALL
+
+[0m
+-- Build files have been written to: /home/malith/driverless_ws_ros2_yolo/build/midline_estimator
+Built target ament_cmake_python_copy_midline_estimator
+running egg_info
+creating midline_estimator.egg-info
+writing midline_estimator.egg-info/PKG-INFO
+writing dependency_links to midline_estimator.egg-info/dependency_links.txt
+writing top-level names to midline_estimator.egg-info/top_level.txt
+writing manifest file 'midline_estimator.egg-info/SOURCES.txt'
+reading manifest file 'midline_estimator.egg-info/SOURCES.txt'
+writing manifest file 'midline_estimator.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_midline_estimator_egg
+-- Install configuration: ""
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/pythonpath.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/pythonpath.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/top_level.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/PKG-INFO
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator-0.0.1-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/midline_node.py
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py:Zone.Identifier
+Listing '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator'...
+Compiling '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/__init__.py'...
+Compiling '/home/malith/driverless_ws_ros2_yolo/install/midline_estimator/lib/python3.12/site-packages/midline_estimator/midline_node.py'...
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/package_run_dependencies/midline_estimator
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/parent_prefix_path/midline_estimator
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/ament_prefix_path.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/ament_prefix_path.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/path.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/environment/path.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.bash
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.zsh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/local_setup.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/package.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/ament_index/resource_index/packages/midline_estimator
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/cmake/midline_estimatorConfig.cmake
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/cmake/midline_estimatorConfig-version.cmake
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/midline_estimator/share/midline_estimator/package.xml

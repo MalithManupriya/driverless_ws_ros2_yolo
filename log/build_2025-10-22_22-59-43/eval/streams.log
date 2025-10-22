@@ -1,0 +1,71 @@
+[0.026s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/eval': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/eval -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/eval
+[0.328s] -- The C compiler identification is GNU 13.3.0
+[0.922s] -- The CXX compiler identification is GNU 13.3.0
+[1.429s] -- Detecting C compiler ABI info
+[1.638s] -- Detecting C compiler ABI info - done
+[1.650s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.651s] -- Detecting C compile features
+[1.653s] -- Detecting C compile features - done
+[1.733s] -- Detecting CXX compiler ABI info
+[1.992s] -- Detecting CXX compiler ABI info - done
+[2.005s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.005s] -- Detecting CXX compile features
+[2.006s] -- Detecting CXX compile features - done
+[2.009s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.167s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.602s] -- Configuring done (2.5s)
+[2.607s] -- Generating done (0.0s)
+[2.609s] [33mCMake Warning:
+[2.609s]   Manually-specified variables were not used by the project:
+[2.609s] 
+[2.609s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[2.609s]     CATKIN_SYMLINK_INSTALL
+[2.609s] 
+[2.609s] [0m
+[2.610s] -- Build files have been written to: /home/malith/driverless_ws_ros2_yolo/build/eval
+[2.617s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/eval' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_yolo/src/eval -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_yolo/install/eval
+[2.618s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/eval': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/eval -- -j8 -l8
+[2.670s] Built target ament_cmake_python_copy_eval_setup
+[2.680s] Built target ament_cmake_python_copy_eval
+[2.918s] running egg_info
+[2.918s] creating eval.egg-info
+[2.940s] writing eval.egg-info/PKG-INFO
+[2.940s] writing dependency_links to eval.egg-info/dependency_links.txt
+[2.941s] writing top-level names to eval.egg-info/top_level.txt
+[2.941s] writing manifest file 'eval.egg-info/SOURCES.txt'
+[3.013s] reading manifest file 'eval.egg-info/SOURCES.txt'
+[3.013s] writing manifest file 'eval.egg-info/SOURCES.txt'
+[3.058s] Built target ament_cmake_python_build_eval_egg
+[3.074s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/eval' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_yolo/build/eval -- -j8 -l8
+[3.075s] Invoking command in '/home/malith/driverless_ws_ros2_yolo/build/eval': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/eval
+[3.083s] -- Install configuration: ""
+[3.084s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/pythonpath.sh
+[3.085s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/pythonpath.dsv
+[3.085s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info
+[3.086s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/dependency_links.txt
+[3.086s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/top_level.txt
+[3.086s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/PKG-INFO
+[3.087s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/SOURCES.txt
+[3.087s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval
+[3.087s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval/nav_eval.py
+[3.087s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval/detection_eval.ipynb
+[3.087s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval/__init__.py
+[3.135s] Listing '/home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval'...
+[3.135s] Compiling '/home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval/__init__.py'...
+[3.136s] Compiling '/home/malith/driverless_ws_ros2_yolo/install/eval/lib/python3.12/site-packages/eval/nav_eval.py'...
+[3.146s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/ament_index/resource_index/package_run_dependencies/eval
+[3.146s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/ament_index/resource_index/parent_prefix_path/eval
+[3.146s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/ament_prefix_path.sh
+[3.147s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/ament_prefix_path.dsv
+[3.148s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/path.sh
+[3.148s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/environment/path.dsv
+[3.149s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/local_setup.bash
+[3.149s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/local_setup.sh
+[3.149s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/local_setup.zsh
+[3.150s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/local_setup.dsv
+[3.150s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/package.dsv
+[3.150s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/ament_index/resource_index/packages/eval
+[3.150s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/cmake/evalConfig.cmake
+[3.151s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/cmake/evalConfig-version.cmake
+[3.151s] -- Installing: /home/malith/driverless_ws_ros2_yolo/install/eval/share/eval/package.xml
+[3.185s] Invoked command in '/home/malith/driverless_ws_ros2_yolo/build/eval' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_yolo/build/eval

@@ -1,0 +1,64 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (2.5s)
+-- Generating done (0.0s)
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CATKIN_INSTALL_INTO_PREFIX_ROOT
+    CATKIN_SYMLINK_INSTALL
+
+[0m
+-- Build files have been written to: /home/malith/driverless_ws_ros2_yolo/build/path_planner
+Built target ament_cmake_python_copy_path_planner
+running egg_info
+creating path_planner.egg-info
+writing path_planner.egg-info/PKG-INFO
+writing dependency_links to path_planner.egg-info/dependency_links.txt
+writing top-level names to path_planner.egg-info/top_level.txt
+writing manifest file 'path_planner.egg-info/SOURCES.txt'
+reading manifest file 'path_planner.egg-info/SOURCES.txt'
+writing manifest file 'path_planner.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_path_planner_egg
+-- Install configuration: ""
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/pythonpath.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/pythonpath.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner-0.0.1-py3.12.egg-info
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner-0.0.1-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner-0.0.1-py3.12.egg-info/top_level.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner-0.0.1-py3.12.egg-info/PKG-INFO
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner-0.0.1-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner/pure_pursuit_node.py
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner/__init__.py
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner/__init__.py:Zone.Identifier
+Listing '/home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner'...
+Compiling '/home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner/__init__.py'...
+Compiling '/home/malith/driverless_ws_ros2_yolo/install/path_planner/lib/python3.12/site-packages/path_planner/pure_pursuit_node.py'...
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/ament_index/resource_index/package_run_dependencies/path_planner
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/ament_index/resource_index/parent_prefix_path/path_planner
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/ament_prefix_path.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/ament_prefix_path.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/path.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/environment/path.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/local_setup.bash
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/local_setup.sh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/local_setup.zsh
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/local_setup.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/package.dsv
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/ament_index/resource_index/packages/path_planner
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/cmake/path_plannerConfig.cmake
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/cmake/path_plannerConfig-version.cmake
+-- Installing: /home/malith/driverless_ws_ros2_yolo/install/path_planner/share/path_planner/package.xml
